@@ -6,6 +6,8 @@ You will find the basics of the mod in the Getting started page, and more advanc
 
 In the index section, you can find all properties existing in the mod, with a short description and a link to its usage.
 
+> List or object start with UpperCase, other properties with lowerCase.
+
 ## Moving platform
 
 A moving platform is a set of blocks moving together, with a texture, read more [here](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms).
