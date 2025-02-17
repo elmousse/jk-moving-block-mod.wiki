@@ -72,5 +72,7 @@ A moving platform is a set of blocks moving together, with a texture, read more 
 | `textureName` | string  | Name of the texture file representing the lever at this area | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
 | `textureOffsetX` | int | [Default 0] Offset of the texture on X axis | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
 | `textureOffsetY` | int | [Default 0] Offset of the texture on Y axis | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
+| `X` | int | X coordinate, relative to the screen | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
+| `Y` | int | Y coordinate, relative to the screen | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
 | `width` | int | Area width in pixels, it allows you to create thin activation area | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
 | `height` | int | Area height in pixels, it allows you to create thin activation area | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
