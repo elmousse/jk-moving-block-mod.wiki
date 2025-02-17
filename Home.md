@@ -10,29 +10,29 @@ In the index section, you can find all properties existing in the mod, with a sh
 
 | Property | Type | Description | How to Use |
 |----------|------|-------------|------------|
-| MovingPlatforms | list | Scope to place some moving platforms |  |
-| MovingPlatform | object | Scope containing moving platform infos |  |
-| screen | int | Screen where the platorm need to be (start at 1) |  |
-| hitboxName | string | Name of the hitbox file |  |
-| textureName | string | Name of the texture file |  |
-| textureOffsetX | int | [Default 0] Offset of the texture on X axis |  |
-| textureOffsetY | int | [Default 0] Offset of the texture on Y axis |  |
-| travelTime | float | Total travel time of the platform through its entire path |  |
-| pingPongMode | bool | [Default false] Enabled, it will do the path forward, then backward |  |
-| leverId | string | Optional link to the associated Lever |  |
-| movingBehaviour | string | Moving behaviour of the platform when a `leverId` is associated |  |
-| Waypoints | list | The moving platform path, defined by several `Waypoint` |  |
+| **MovingPlatforms** | list | Scope to place some moving platforms |  |
+| **MovingPlatform** | object | Scope containing moving platform infos |  |
+| **screen** | int | Screen where the platorm need to be (start at 1) |  |
+| **hitboxName** | string | Name of the hitbox file |  |
+| **textureName** | string | Name of the texture file |  |
+| **textureOffsetX** | int | [Default 0] Offset of the texture on X axis |  |
+| **textureOffsetY** | int | [Default 0] Offset of the texture on Y axis |  |
+| **travelTime** | float | Total travel time of the platform through its entire path |  |
+| **pingPongMode** | bool | [Default false] Enabled, it will do the path forward, then backward |  |
+| **leverId** | string | Optional link to the associated Lever |  |
+| **movingBehaviour** | string | Moving behaviour of the platform when a `leverId` is associated |  |
+| **Waypoints** | list | The moving platform path, defined by several `Waypoint` |  |
 
 ### Waypoint
 
 | Properties | Type | Description | How to Use |
 |------------|------|-------|------------|
-| Waypoint | object | Scope containing waypoint infos |  |
-| X | int | X coordinate, relative to the screen |  |
-| Y | int | Y coordinate, relative to the screen |  |
-| screenOffset | int | Option to let the platform pass through different screens |  |
-| time | float | The time from the start at which the platform should reach this waypoint |  |
-| relativeTime | float | The time from the previous waypoint at which the platform should reach this waypoint |  |
+| **Waypoint** | object | Scope containing waypoint infos |  |
+| **X** | int | X coordinate, relative to the screen |  |
+| **Y** | int | Y coordinate, relative to the screen |  |
+| **screenOffset** | int | Option to let the platform pass through different screens |  |
+| **time** | float | The time from the start at which the platform should reach this waypoint |  |
+| **relativeTime** | float | The time from the previous waypoint at which the platform should reach this waypoint |  |
 
 ### Critical area
 
