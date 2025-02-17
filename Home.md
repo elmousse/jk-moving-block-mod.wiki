@@ -2,9 +2,9 @@ Welcome to the documentation for the Moving Block Mod in Jump King!
 
 You will find the basics of the mod in the Getting started page, and more advanced options in the Moving platform and Lever pages.
 
-# Index
+# Property reference
 
-In the index section, you can find all properties existing in the mod, with a short description and a link to its usage.
+In this section, you can find all properties existing in the mod, with a short description and a link to its usage.
 
 > List or object start with UpperCase, other properties with lowerCase.
 
