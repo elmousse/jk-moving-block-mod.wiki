@@ -2,4 +2,4 @@
 
 This is the end.
 
-[Steam workshop mod]
+[Steam workshop mod](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/)
