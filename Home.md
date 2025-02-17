@@ -22,6 +22,7 @@ In the index section, you can find all properties existing in the mod, with a sh
 | **leverId** | string | Optional link to the associated Lever |  |
 | **movingBehaviour** | string | Moving behaviour of the platform when a `leverId` is associated |  |
 | **Waypoints** | list | The moving platform path, defined by several `Waypoint` |  |
+| **CriticalAreas** | list | Critical areas the moving platform might have `CriticalArea` |  |
 
 ### Waypoint
 
@@ -38,3 +39,9 @@ In the index section, you can find all properties existing in the mod, with a sh
 
 | Properties | Type | Description | How to Use |
 |------------|------|-------|------------|
+| **CriticalArea** | object | Scope containing critical area infos |  |
+| **X** | int | X coordinate, relative to the screen |  |
+| **Y** | int | Y coordinate, relative to the screen |  |
+| **width** | int | Area width (in pixels, not blocks) |  |
+| **height** | int | Area height (in pixels, not blocks) |  |
+| **screenOffset** | int | Offset screen of the area |  |
