@@ -1,6 +1,8 @@
 Welcome to the documentation for the Moving Block Mod in Jump King!
 
-You will find the basics of the mod in the [Getting started] page, and more advanced options in the [Moving platform] and [Lever] pages.
+You will find the basics of the mod in the [Getting started](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Getting-Started) page,
+and more advanced options in the [Moving platform](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-Platform) and
+[Lever](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Lever) pages.
 
 # Property reference
 
