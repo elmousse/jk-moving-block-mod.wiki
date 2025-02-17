@@ -1,5 +1,3 @@
-# Getting Started
-
 This mod introduces **moving platforms** to *Jump King*,
 allowing map creators to create dynamic, moving obstacles. You can control
 the movement, speed, and even the behavior of these platforms through
