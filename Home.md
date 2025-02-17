@@ -2,32 +2,28 @@ Welcome to the documentation for the Moving Block Mod in Jump King!
 
 You will find the basics of the mod in the Getting started page, and more advanced options in the Moving platform and Lever pages.
 
-## Table of contents
+# Index
 
-### [**Getting Started**](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Getting-Started)
+In the index section, you can find all properties existing in the mod, with a short description and a link to its usage.
 
-#### [Mod structure in a map](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Getting-Started#mod-structure-in-a-map)
+## Moving platform
 
-#### [Create your first moving platform](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Getting-Started#create-your-first-moving-platform)
+| Property | Type | Description | How to Use |
+|----------|------|-------------|------------|
+| MovingPlatforms | list | Scope to place some moving platforms |  |
+| MovingPlatform | object | Scope containing moving platform infos |  |
+| hitboxName | string | Name of the hitbox file |  |
+| textureName | string | Name of the texture file |  |
+| textureOffsetX | int | Offset of the texture on X axis |  |
+| textureOffsetY | int | Offset of the texture on Y axis |  |
+| total | int | Offset of the texture on Y axis |  |
 
-##### [Setup the definition file](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Getting-Started#setup-the-definition-file)
+### Waypoint
 
-##### [Add a hitbox](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Getting-Started#add-a-hitbox)
+| Properties | Type | Description | How to Use |
+|------------|------|-------|------------|
 
-##### [Add a texture](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Getting-Started#add-a-texture)
+### Critical area
 
-##### [Add movement to the platform](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Getting-Started#add-movement-to-the-platform)
-
-### [**Getting Started**](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Getting-Started)
-
-#### [Mod structure in a map](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Getting-Started#mod-structure-in-a-map)
-
-#### [Create your first moving platform](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Getting-Started#create-your-first-moving-platform)
-
-##### [Setup the definition file](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Getting-Started#setup-the-definition-file)
-
-##### [Add a hitbox](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Getting-Started#add-a-hitbox)
-
-##### [Add a texture](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Getting-Started#add-a-texture)
-
-##### [Add movement to the platform](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Getting-Started#add-movement-to-the-platform)
+| Properties | Type | Description | How to Use |
+|------------|------|-------|------------|
