@@ -59,7 +59,8 @@ A moving platform is a set of blocks moving together, with a texture, read more 
 | `Levers` | list | Scope containing some `Lever` | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
 | `Lever` | object| Scope containing lever infos | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
 | `leverId` | string | Identifier of the lever when linking to moving platforms | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
-| `startState` | bool | Identifier of the lever when linking to moving platforms | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
+| `startState` | bool | State when start a new game | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
+| `activationType` | string | Lever behaviour when the player triggers it | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
 | `LeverAreas` | list | Scope containing some `LeverArea` | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
 
 ### LeverArea
@@ -67,6 +68,9 @@ A moving platform is a set of blocks moving together, with a texture, read more 
 | Properties | Type | Description | How to Use |
 |------------|------|-------|------------|
 | `LeverArea` | object | Scope containing lever area infos | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
-| `leverId` | string | Identifier of the lever when linking to moving platforms | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
-| `startState` | bool | Identifier of the lever when linking to moving platforms | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
-| `LeverAreas` | list | Scope containing some `LeverArea` | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
+| `screen` | int | Screen where the activation area is, a moving platform can be controlled through multiple screen | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
+| `textureName` | string  | Name of the texture file representing the lever at this area | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
+| `textureOffsetX` | int | [Default 0] Offset of the texture on X axis | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
+| `textureOffsetY` | int | [Default 0] Offset of the texture on Y axis | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
+| `width` | int | Area width in pixels, it allows you to create thin activation area | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
+| `height` | int | Area height in pixels, it allows you to create thin activation area | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
