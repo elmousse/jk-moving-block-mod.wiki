@@ -8,52 +8,63 @@ In the index section, you can find all properties existing in the mod, with a sh
 
 ## Moving platform
 
+A moving platform is a set of blocks moving together, with a texture, read more [here](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms).
+
 | Property | Type | Description | How to Use |
 |----------|------|-------------|------------|
-| `MovingPlatforms` | list | Scope to place some moving platforms |  |
-| `MovingPlatform` | object | Scope containing moving platform infos |  |
-| `screen` | int | Screen where the platorm need to be (start at 1) |  |
-| `hitboxName` | string | Name of the hitbox file |  |
-| `textureName` | string | Name of the texture file |  |
-| `textureOffsetX` | int | [Default 0] Offset of the texture on X axis |  |
-| `textureOffsetY` | int | [Default 0] Offset of the texture on Y axis |  |
-| `travelTime` | float | Total travel time of the platform through its entire path |  |
-| `pingPongMode` | bool | [Default false] Enabled, it will do the path forward, then backward |  |
-| `leverId` | string | Optional link to the associated Lever |  |
-| `movingBehaviour` | string | Moving behaviour of the platform when a `leverId` is associated |  |
-| `Waypoints` | list | The moving platform path, defined by several `Waypoint` |  |
-| `CriticalAreas` | list | Critical areas the moving platform might have `CriticalArea` |  |
+| `MovingPlatforms` | list | Scope to place some moving platforms | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
+| `MovingPlatform` | object | Scope containing moving platform infos | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
+| `screen` | int | Screen where the platorm need to be (start at 1) | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
+| `hitboxName` | string | Name of the hitbox file | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
+| `textureName` | string | Name of the texture file | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
+| `textureOffsetX` | int | [Default 0] Offset of the texture on X axis | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
+| `textureOffsetY` | int | [Default 0] Offset of the texture on Y axis | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
+| `travelTime` | float | Total travel time of the platform through its entire path | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
+| `pingPongMode` | bool | [Default false] Enabled, it will do the path forward, then backward | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
+| `leverId` | string | Optional link to the associated Lever | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
+| `movingBehaviour` | string | Moving behaviour of the platform when a `leverId` is associated | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
+| `Waypoints` | list | The moving platform path, defined by several `Waypoint` | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
+| `CriticalAreas` | list | Critical areas the moving platform might have `CriticalArea` | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
 
 ### Waypoint
 
 | Properties | Type | Description | How to Use |
 |------------|------|-------|------------|
-| `Waypoint` | object | Scope containing waypoint infos |  |
-| `X` | int | X coordinate, relative to the screen |  |
-| `Y` | int | Y coordinate, relative to the screen |  |
-| `screenOffset` | int | Option to let the platform pass through different screens |  |
-| `time` | float | The time from the start at which the platform should reach this waypoint |  |
-| `relativeTime` | float | The time from the previous waypoint at which the platform should reach this waypoint |  |
+| `Waypoint` | object | Scope containing waypoint infos | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
+| `X` | int | X coordinate, relative to the screen | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
+| `Y` | int | Y coordinate, relative to the screen | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
+| `screenOffset` | int | Option to let the platform pass through different screens | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
+| `time` | float | The time from the start at which the platform should reach this waypoint | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
+| `relativeTime` | float | The time from the previous waypoint at which the platform should reach this waypoint | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
 
 ### Critical area
 
 | Properties | Type | Description | How to Use |
 |------------|------|-------|------------|
-| `CriticalArea` | object | Scope containing critical area infos |  |
-| `X` | int | X coordinate, relative to the screen |  |
-| `Y` | int | Y coordinate, relative to the screen |  |
-| `width` | int | Area width (in pixels, not blocks) |  |
-| `height` | int | Area height (in pixels, not blocks) |  |
-| `screenOffset` | int | Offset screen of the area |  |
-| `respawnX` | int | When area triggered, X coordinate where the player respawn |  |
-| `respawnY` | int | When area triggered, Y coordinate where the player respawn |  |
+| `CriticalArea` | object | Scope containing critical area infos | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
+| `X` | int | X coordinate, relative to the screen | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
+| `Y` | int | Y coordinate, relative to the screen | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
+| `width` | int | Area width (in pixels, not blocks) | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
+| `height` | int | Area height (in pixels, not blocks) | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
+| `screenOffset` | int | Offset screen of the area | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
+| `respawnX` | int | When area triggered, X coordinate where the player respawn | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
+| `respawnY` | int | When area triggered, Y coordinate where the player respawn | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
 
 ## Lever
 
 | Properties | Type | Description | How to Use |
 |------------|------|-------|------------|
-| `Levers` | list | Scope containing some `Lever` |  |
-| `Lever` | object| Scope containing lever infos |  |
-| `leverId` | string | Identifier of the lever when linking to moving platforms |  |
-| `startState` | bool | Identifier of the lever when linking to moving platforms |  |
-| `LeverAreas` | list | Scope containing some `LeverArea` |  |
+| `Levers` | list | Scope containing some `Lever` | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
+| `Lever` | object| Scope containing lever infos | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
+| `leverId` | string | Identifier of the lever when linking to moving platforms | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
+| `startState` | bool | Identifier of the lever when linking to moving platforms | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
+| `LeverAreas` | list | Scope containing some `LeverArea` | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
+
+### LeverArea
+
+| Properties | Type | Description | How to Use |
+|------------|------|-------|------------|
+| `LeverArea` | object | Scope containing lever area infos | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
+| `leverId` | string | Identifier of the lever when linking to moving platforms | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
+| `startState` | bool | Identifier of the lever when linking to moving platforms | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
+| `LeverAreas` | list | Scope containing some `LeverArea` | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
