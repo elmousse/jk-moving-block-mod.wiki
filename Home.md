@@ -60,6 +60,8 @@ A [critical area](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Movin
 
 ## Lever
 
+A [lever](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Levers) is a block that has a specific behavior on its linked moving platforms.
+
 | Properties | Type | Description | How to Use |
 |------------|------|-------|------------|
 | `Levers` | list | Scope containing some `Lever` | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
@@ -70,6 +72,8 @@ A [critical area](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Movin
 | `LeverAreas` | list | Scope containing some `LeverArea` | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
 
 ### LeverArea
+
+A [lever area](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Levers) is the physical representation of a lever in the level. This is what the player triggers and sees. There can be more than one per lever.
 
 | Properties | Type | Description | How to Use |
 |------------|------|-------|------------|
