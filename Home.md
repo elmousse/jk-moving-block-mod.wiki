@@ -12,7 +12,7 @@ In this section, you can find all properties existing in the mod, with a short d
 
 ## Moving platform
 
-A moving platform is a set of blocks moving together, with a texture, read more [here](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms).
+A [moving platform](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) is a set of blocks moving together, with a texture.
 
 | Property | Type | Description | How to Use |
 |----------|------|-------------|------------|
@@ -32,6 +32,8 @@ A moving platform is a set of blocks moving together, with a texture, read more 
 
 ### Waypoint
 
+A [waypoint](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) represents a key position that the moving platform will pass through at a certain time.
+
 | Properties | Type | Description | How to Use |
 |------------|------|-------|------------|
 | `Waypoint` | object | Scope containing waypoint infos | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
@@ -42,6 +44,8 @@ A moving platform is a set of blocks moving together, with a texture, read more 
 | `relativeTime` | float | The time from the previous waypoint at which the platform should reach this waypoint | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
 
 ### Critical area
+
+A [critical area](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) is used to prevent a situation where possible compression could occur between a moving platform and a solid block.
 
 | Properties | Type | Description | How to Use |
 |------------|------|-------|------------|

@@ -30,7 +30,7 @@ Here’s a quick overview of the folder structure inside the mod:
 ```
 
 In the Getting Started section, we will focus on how to setup a simple
-moving platform, more advanced topics about them are available in the 
+moving platform, more advanced topics about them are available in the
 moving platform section. Same for the levers.
 
 ## Create your first moving platform
