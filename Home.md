@@ -27,7 +27,7 @@ A [moving platform](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Mov
 | `PingPongMode` | bool | [Default false] Enabled, it will do the path forward, then backward | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
 | `LeverId` | string | Optional link to the associated `Lever` | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
 | `MovingBehaviour` | string | Moving behaviour of the platform when a `LeverId` is associated | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
-| `Waypoints` | list | The moving platform path, defined by several `Waypoint` | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
+| `Path` | list | The moving platform path, defined by several `Waypoint` | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
 | `CriticalAreas` | list | Critical areas the moving platform might have | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
 
 ### Waypoint
