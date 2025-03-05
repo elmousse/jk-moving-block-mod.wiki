@@ -66,7 +66,7 @@ A [lever](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Levers) is a 
 |------------|------|-------|------------|
 | `Levers` | list | Scope containing some `Lever` | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
 | `Lever` | object| Scope containing lever infos | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
-| `LeverId` | string | Identifier of the lever when linking to moving platforms | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
+| `Id` | string | Identifier of the lever when linking to moving platforms | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
 | `StartState` | bool | State when start a new game | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
 | `ActivationType` | string | Lever behaviour when the player triggers it | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
 | `LeverAreas` | list | Scope containing some `LeverArea` | [Link](https://github.com/elmousse/MovingBlockMod-JumpKing/wiki/Moving-platforms) |
