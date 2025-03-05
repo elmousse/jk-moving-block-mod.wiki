@@ -58,12 +58,12 @@ list, and each platform should be defined inside a
 ```
 
 Let's start by providing the mod at which screen the platform will be
-placed. This is done by adding the `<screen>` tag.
+placed. This is done by adding the `<Screen>` tag.
 
 ```xml
 <MovingPlatforms>
     <MovingPlatform>
-        <screen>1</screen> <!-- the platform will be placed at screen 1 -->
+        <Screen>1</Screen> <!-- the platform will be placed at screen 1 -->
     </MovingPlatform>
 </MovingPlatforms>
 ```
@@ -80,13 +80,13 @@ should be 6x2 pixels.
 Convert it to a .xnb file, place it inside the `/moving_platforms/hitboxes` folder.
 
 Then, reference it in the definition file using the
-`<hitboxName>` tag to specify the hitbox file name.
+`<HitboxName>` tag to specify the hitbox file name.
 
 ```xml
 <MovingPlatforms>
     <MovingPlatform>
-        <screen>1</screen>
-        <hitboxName>platform-6-2-hitbox</hitboxName> <!-- your hitbox file name -->
+        <Screen>1</Screen>
+        <HitboxName>platform-6-2-hitbox</HitboxName> <!-- your hitbox file name -->
     </MovingPlatform>
 </MovingPlatforms>
 ```
@@ -103,14 +103,14 @@ platform’s hitbox when designing the map, without applying any texture, the de
 Same as the hitbox, convert it to a .xnb file, place it inside the `/moving_platforms/textures` folder.
 
 Then, reference it in the definition file using the
-`<textureName>` tag to specify the texture file name.
+`<TextureName>` tag to specify the texture file name.
 
 ```xml
 <MovingPlatforms>
     <MovingPlatform>
-        <screen>1</screen>
-        <hitboxName>platform-6-2-hitbox</hitboxName>
-        <textureName>platform-6-2-texture</textureName> <!-- your texture file name -->
+        <Screen>1</Screen>
+        <HitboxName>platform-6-2-hitbox</HitboxName>
+        <TextureName>platform-6-2-texture</TextureName> <!-- your texture file name -->
     </MovingPlatform>
 </MovingPlatforms>
 ```
@@ -118,11 +118,11 @@ Then, reference it in the definition file using the
 ### Add movement to the platform
 
 To make the platform move, you need to define a path for it to follow. This
-is done by adding multiple `<Waypoint>` tags inside a
-`<Waypoints>` list. Each waypoint must have at least a
+is done by adding multiple `<Waypoint>` tags inside the
+`<Path>`. Each waypoint must have at least a
 position.
 
-In addition to defining the path, you must specify a `<travelTime>` for the
+In addition to defining the path, you must specify a `<TravelTime>` for the
 platform. This determines how fast it moves.
 
 Let’s create a simple back-and-forth movement for our platform. To do this,
@@ -131,17 +131,17 @@ position. The full round trip (going to the endpoint and coming back) will
 take 10 seconds.
 
 To ensure it moves back and forth automatically, we add
-`<pingPongMode>` tag and set it to `true`.
+`<PingPongMode>` tag and set it to `true`.
 
 ```xml
 <MovingPlatforms>
     <MovingPlatform>
-        <screen>1</screen>
-        <hitboxName>platform-6-2-hitbox</hitboxName>
-        <textureName>platform-6-2-texture</textureName>
-        <travelTime>10</travelTime>
-        <pingPongMode>true</pingPongMode>
-        <Waypoints>
+        <Screen>1</Screen>
+        <HitboxName>platform-6-2-hitbox</HitboxName>
+        <TextureName>platform-6-2-texture</TextureName>
+        <TravelTime>10</TravelTime>
+        <PingPongMode>true</PingPongMode>
+        <Path>
             <Waypoint>
                 <X>240</X>
                 <Y>100</Y>
@@ -150,7 +150,7 @@ To ensure it moves back and forth automatically, we add
                 <X>240</X>
                 <Y>400</Y>
             </Waypoint>
-        </Waypoints>
+        </Path>
     </MovingPlatform>
 </MovingPlatforms>
 ```
